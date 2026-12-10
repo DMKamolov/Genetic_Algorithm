@@ -259,7 +259,7 @@ A fair evaluation would compare it against random search, hill climbing, simulat
 
 What i think a GA is that it is a search engine you steer through two choices, the encoding and the fitness function.
 
-The second lesson is what led me to Project III: if a GA optimizes exactly what you measure, what happens when the measure itself points the wrong way? See [Searching without a goal](https://diyor.me/novelty_search/).
+The second lesson is what led me to Project III: if a GA optimizes exactly what you measure, what happens when the measure itself points the wrong way? See [Searching without a goal](https://github.com/DMKamolov/novelty_search#readme).
 
 ## The class activity
 
