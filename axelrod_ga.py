@@ -15,11 +15,11 @@ environment" experiment, as described in Chapter 1 of Melanie Mitchell's
   * Fitter strategies get more offspring (selection), offspring mix their
     parents' strings (crossover), and a few letters flip at random (mutation).
 
-defection spreads first, then
-TIT FOR TAT-like "reciprocators" appear and cooperation takes over. Runs
-differ -- in some, cooperation never fully recovers, and in others the
-strategies cooperate with each other without being able to resist a pure
-defector. Comparing runs is part of the lesson.
+When the strategies play each other, the book's story is that defection
+spreads first, then TIT FOR TAT-like "reciprocators" appear and cooperation
+takes over. Runs differ -- in some, cooperation never fully recovers, and in
+others the strategies cooperate with each other without being able to resist
+a pure defector. Comparing runs is part of the lesson.
 
     python axelrod_ga.py                               # one run (seed 16), generation by generation
     python axelrod_ga.py --seed 34                     # another run: cooperation, invasion, recovery
@@ -33,7 +33,6 @@ Only the standard library is needed; matplotlib is needed only for --plot.
 import argparse
 import random
 import statistics
-import matplotlib.pyplot as plt
 
 # ---------------------------------------------------------------------------
 # 1. The game
