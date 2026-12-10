@@ -40,7 +40,7 @@ This project is me answering them.
 
 The Prisoner's Dilemma was a good place to do that, for two reasons. First, it is groundwork for Project III and for my thesis: I see the GA as a possible model for the next project. Second, it is a lens on policy in Central Asia. Can a GA show how governments and public agencies in the region make decisions across different situations? When does cooperation pay, and how does the answer shift over time, across regions, and as the environment changes?
 
-The game is also easy to understand, so the attention stays on the algorithm. And every part of a GA shows up in a form you can actually read. The best strategy depends on what everyone else does, which is true of markets, politics and evolution alike.
+The game is also easy to understand. The best strategy depends on what everyone else does, which is true of markets, politics and evolution alike.
 
 ## What is a genetic algorithm?
 
